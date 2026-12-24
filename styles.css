@@ -139,16 +139,16 @@ img {
   color: var(--text);
 }
 
-.studio-link {
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
+.studio-logo-link {
+  display: block;
+  width: fit-content;
+  margin: 0.5rem 0 var(--space-05);
 }
 
-.studio-link:hover,
-.studio-link:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+.studio-logo {
+  display: block;
+  width: clamp(9.5rem, 16vw, 12rem);
+  height: auto;
 }
 
 .studio-sim {
